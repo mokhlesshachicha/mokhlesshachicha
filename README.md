@@ -38,15 +38,6 @@
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mokhlesshachicha&theme=dark&show_icons=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mokhlesshachicha&theme=dark&layout=compact" />
-</div>
-
----
-
 ## 🚀 Featured Projects
 
 <!-- Pinned projects will display automatically when you pin them on your profile -->
